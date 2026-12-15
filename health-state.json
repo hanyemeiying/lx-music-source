@@ -41,8 +41,8 @@
       "last_status": "失效"
     },
     "api.bileizhen.top": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 2,
+      "last_status": "失效"
     },
     "api.bugpk.com": {
       "consecutive_failures": 0,
@@ -97,8 +97,8 @@
       "last_status": "可用"
     },
     "api.xcvts.cn": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "api.xinghai-backend.cn": {
       "consecutive_failures": 2,
@@ -145,7 +145,7 @@
       "last_status": "可用"
     },
     "dl.stream.qqmusic.qq.com": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "last_status": "异常"
     },
     "ffapi.cn": {
@@ -182,7 +182,7 @@
     },
     "mcp.nianxinxz.com": {
       "consecutive_failures": 0,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "metings.qjqq.cn": {
       "consecutive_failures": 0,
@@ -265,8 +265,8 @@
       "last_status": "可用"
     },
     "tang.api.s01s.cn": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 2,
+      "last_status": "失效"
     },
     "u.y.qq.com": {
       "consecutive_failures": 0,
@@ -324,7 +324,7 @@
     "flower": "异常",
     "grass": "异常",
     "helloworld": "可用",
-    "huanyin": "可用",
+    "huanyin": "异常",
     "huibq": "失效",
     "hyw": "可用",
     "ikun": "失效",
@@ -336,5 +336,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-14 14:51"
+  "updated_at": "2026-12-15 21:05"
 }
